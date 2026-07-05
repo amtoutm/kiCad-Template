@@ -1,0 +1,76 @@
+kibot:
+  version: 1
+
+preflight:
+  erc:
+    enabled: true
+    dir: fabrication/reports
+    output: erc_report.html
+  drc:
+    enabled: true
+    dir: fabrication/reports
+    output: drc_report.html
+
+outputs:
+  - name: schematic_pdf
+    comment: 'Schematic PDF'
+    type: pdf_sch_print
+    dir: fabrication/pdf
+    options:
+      output: schematic.pdf
+      frame: true
+
+  - name: assembly_pdf
+    comment: 'PCB assembly PDF (front and back)'
+    type: pcb_print
+    dir: fabrication/pdf
+    options:
+      output: assembly.pdf
+      format: PDF
+      pages:
+        - sheet: 'Top Assembly'
+          layers:
+            - layer: F.Silkscreen
+            - layer: F.Fab
+            - layer: Edge.Cuts
+        - sheet: 'Bottom Assembly'
+          layers:
+            - layer: B.Silkscreen
+            - layer: B.Fab
+            - layer: Edge.Cuts
+
+  - name: gerbers
+    comment: 'Gerber files'
+    type: gerber
+    dir: fabrication/gerbers
+    layers: all
+
+  - name: drill
+    comment: 'Drill file'
+    type: excellon
+    dir: fabrication/gerbers
+
+  - name: bom
+    comment: 'Bill of materials'
+    type: bom
+    dir: fabrication/bom
+    options:
+      format: CSV
+      output: bom.csv
+
+  - name: pick_and_place
+    comment: 'Pick and place (component position) file'
+    type: position
+    dir: fabrication/pick_place
+    options:
+      format: CSV
+
+  - name: fabrication_zip
+    comment: 'ZIP archive with gerbers and drill for the board house'
+    type: compress
+    dir: fabrication
+    options:
+      output: gerbers.zip
+      files:
+        - from_output: gerbers
+        - from_output: drill

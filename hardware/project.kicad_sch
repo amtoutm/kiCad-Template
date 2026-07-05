@@ -1,0 +1,383 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "00000000-0000-0000-0000-000000000000")
+	(paper "A4")
+	(lib_symbols)
+	(title_block
+		(title "PROJECT_NAME")
+		(date "")
+		(rev "A")
+		(company "")
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 45 55)
+		(row_heights 6 6 6 6 6 6 6 6 6 6)
+		(cells
+			(table_cell "Parameter"
+				(exclude_from_sim no)
+				(at 20 25 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "1a2c0f68-4073-46d9-b9df-647fcbcfcccb")
+			)
+			(table_cell "Value"
+				(exclude_from_sim no)
+				(at 65 25 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "cdaaf0fd-8296-45b9-96b6-e4446b903d5a")
+			)
+			(table_cell "Board Name"
+				(exclude_from_sim no)
+				(at 20 31 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6a199cbb-1368-48dd-b857-3bb81fea52d1")
+			)
+			(table_cell "PROJECT_NAME"
+				(exclude_from_sim no)
+				(at 65 31 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "87f3aae4-4969-422e-9fda-9abe4d3f8f64")
+			)
+			(table_cell "Revision"
+				(exclude_from_sim no)
+				(at 20 37 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "fc3dd782-dfc4-4ec7-a847-95e0896cc2cc")
+			)
+			(table_cell "A"
+				(exclude_from_sim no)
+				(at 65 37 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c858dc5b-fbe6-4b9a-8052-7be9f59b8bd0")
+			)
+			(table_cell "PCB Type"
+				(exclude_from_sim no)
+				(at 20 43 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2eafdf27-b144-458a-af79-1cbf8c87643f")
+			)
+			(table_cell "Rigid, FR4"
+				(exclude_from_sim no)
+				(at 65 43 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "cf0cd113-4dda-4638-8d5f-94b9d5d9bdf6")
+			)
+			(table_cell "Layer Stack"
+				(exclude_from_sim no)
+				(at 20 49 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d7f954b1-8190-4397-ac70-0c10855333cf")
+			)
+			(table_cell "2 layers (F.Cu / B.Cu)"
+				(exclude_from_sim no)
+				(at 65 49 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8f33608f-7a7e-40fa-90ab-d096b64b39ac")
+			)
+			(table_cell "Board Thickness"
+				(exclude_from_sim no)
+				(at 20 55 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e633a8cb-056f-4806-8682-e2aba9f1367c")
+			)
+			(table_cell "1.6 mm"
+				(exclude_from_sim no)
+				(at 65 55 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "302591d4-fbb7-41c8-a995-050804aab2a1")
+			)
+			(table_cell "Copper Weight"
+				(exclude_from_sim no)
+				(at 20 61 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6aa76593-35af-4363-9888-f8a70ee74371")
+			)
+			(table_cell "1 oz (35 um) outer"
+				(exclude_from_sim no)
+				(at 65 61 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c02387cc-0cd4-485b-b560-c61dd0ca3b22")
+			)
+			(table_cell "Min Trace / Space"
+				(exclude_from_sim no)
+				(at 20 67 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "565edc7d-d1c1-4197-b704-eec759cdb7af")
+			)
+			(table_cell "0.15 mm / 0.15 mm"
+				(exclude_from_sim no)
+				(at 65 67 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "833efaf0-dc26-43db-a787-c7cd16224ca6")
+			)
+			(table_cell "Min Via / Drill"
+				(exclude_from_sim no)
+				(at 20 73 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "3b175a16-ce3b-4dd4-b3f6-e0c58e168579")
+			)
+			(table_cell "0.6 mm / 0.3 mm"
+				(exclude_from_sim no)
+				(at 65 73 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8b72ba79-adc8-40db-99de-4721aeb6f2eb")
+			)
+			(table_cell "Surface Finish"
+				(exclude_from_sim no)
+				(at 20 79 0)
+				(size 45 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "9f5b8989-1809-42f4-9ecc-3dea8b9d518f")
+			)
+			(table_cell "HASL (lead-free)"
+				(exclude_from_sim no)
+				(at 65 79 0)
+				(size 55 6)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c7803c88-d852-4bf8-8be1-601118ab7116")
+			)
+		)
+	)
+
+	(sheet_instances
+		(path "/" (page "1"))
+	)
+)

@@ -1,0 +1,36 @@
+# KiCad backups and locks
+*.bak
+*-bak
+*~
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+*.lck
+*.lock
+
+# KiCad project local settings
+*.kicad_prl
+
+# Plot / fabrication output (regeneratable)
+hardware/fabrication/gerbers/*
+hardware/fabrication/pdf/*
+hardware/fabrication/pick_place/*
+hardware/fabrication/bom/*
+hardware/fabrication/reports/*
+hardware/outputs/*
+!hardware/fabrication/gerbers/.gitkeep
+!hardware/fabrication/pdf/.gitkeep
+!hardware/fabrication/pick_place/.gitkeep
+!hardware/fabrication/bom/.gitkeep
+!hardware/fabrication/reports/.gitkeep
+!hardware/outputs/.gitkeep
+
+# KiCad automatic project backups (regeneratable, not versioned history)
+hardware/project-backups/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp

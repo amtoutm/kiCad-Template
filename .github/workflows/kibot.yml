@@ -1,0 +1,29 @@
+name: KiBot fabrication outputs
+
+on:
+  push:
+    paths:
+      - 'hardware/**'
+      - '.github/workflows/kibot.yml'
+  workflow_dispatch: {}
+
+jobs:
+  kibot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run KiBot
+        uses: INTI-CMNB/KiBot@v2_k9
+        with:
+          config: hardware/kibot.yaml
+          board: hardware/project.kicad_pcb
+          schema: hardware/project.kicad_sch
+          dir: fabrication
+
+      - name: Upload fabrication artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fabrication-outputs
+          path: fabrication/
